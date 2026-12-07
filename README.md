@@ -12,6 +12,7 @@
 ## Features
 
 - `.debug_panic()` - this will panic only on an error in debug, but still propagates the `Result<T, E>` type when in release mode.
+- `.debug_panic_if()` - this will panic if the predicate is met and on an error value in debug, but still propagates the `Result<T, E>` type when in release mode.
 
 ## Example usage
 
