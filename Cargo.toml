@@ -4,5 +4,7 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT"
 description = "Niche debug and release error handling"
+repository = "https://github.com/JodusMelodus/err_flow"
+categories = ["errors", "error-handling", "ui-errors"]
 
 [dependencies]
