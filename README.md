@@ -4,5 +4,6 @@
 [![GitHub license](https://img.shields.io/github/license/JodusMelodus/err_flow)](https://github.com/JodusMelodus/err_flow/blob/main/LICENSE.md)
 
 [![Rust Tests](https://github.com/JodusMelodus/err_flow/actions/workflows/tests.yml/badge.svg)](https://github.com/JodusMelodus/err_flow/actions/workflows/tests.yml)
+[![Publish Crate](https://github.com/JodusMelodus/err_flow/actions/workflows/crates.yml/badge.svg)](https://github.com/JodusMelodus/err_flow/actions/workflows/crates.yml)
 
 [![Rust Version](https://img.shields.io/badge/rust-1.70%2B-blue)](https://www.rust-lang.org/)
