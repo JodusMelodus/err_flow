@@ -9,6 +9,10 @@
 [![Rust Version](https://img.shields.io/badge/rust-1.70%2B-blue)](https://www.rust-lang.org/)
 
 
+## Features
+
+- `.debug_panic()` - this will panic only on an error in debug, but still propagates the `Result<T, E>` type when in release mode.
+
 ## Example usage
 
 Find examples [here](examples/basic.rs)
