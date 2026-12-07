@@ -1,5 +1,5 @@
 [package]
-name = "dyn_err"
+name = "err_flow"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"

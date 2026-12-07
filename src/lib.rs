@@ -1,14 +1,20 @@
-pub fn add(left: u64, right: u64) -> u64 {
-    left + right
+use std::fmt::Debug;
+
+pub trait ResultExt<T, E> {
+    fn debug_panic(self) -> Result<T, E>;
 }
 
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn it_works() {
-        let result = add(2, 2);
-        assert_eq!(result, 4);
+impl<T, E: Debug> ResultExt<T, E> for Result<T, E> {
+    #[track_caller]
+    fn debug_panic(self) -> Result<T, E> {
+        match self {
+            Ok(v) => Ok(v),
+            Err(e) => {
+                if cfg!(debug_assertions) {
+                    panic!("Unhandled error: {e:?}");
+                }
+                Err(e)
+            }
+        }
     }
 }

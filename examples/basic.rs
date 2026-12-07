@@ -1,8 +1,11 @@
-use dyn_err::add;
+use std::io::Error;
 
-fn main() {
-    let a = 3;
-    let b = 9;
-    let c = add(a, b);
-    println!("a + b = {c}");
+use err_flow::ResultExt;
+
+fn main() -> Result<(), Error> {
+    let readme = std::fs::read_to_string("README.mdf").debug_panic()?;
+
+    println!("README:\n{readme}");
+
+    Ok(())
 }
