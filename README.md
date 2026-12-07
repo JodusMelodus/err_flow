@@ -7,3 +7,14 @@
 [![Publish Crate](https://github.com/JodusMelodus/err_flow/actions/workflows/crates.yml/badge.svg)](https://github.com/JodusMelodus/err_flow/actions/workflows/crates.yml)
 
 [![Rust Version](https://img.shields.io/badge/rust-1.70%2B-blue)](https://www.rust-lang.org/)
+
+
+## Example usage
+
+Find examples [here](examples/basic.rs)
+
+Run included example with the following command:
+
+```sh
+cargo run --example basic
+```
