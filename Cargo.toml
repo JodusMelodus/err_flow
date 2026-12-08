@@ -3,8 +3,10 @@ name = "err_flow"
 version = "0.1.1"
 edition = "2024"
 license = "MIT"
+authors = ["P. Gricius"]
 description = "Niche debug and release error handling"
 repository = "https://github.com/JodusMelodus/err_flow"
-categories = ["error", "error-handling"]
+categories = ["value-formatting", "development-tools::debugging"]
+keywords = ["error", "error-handling", "errors", "ui-error"]
 
 [dependencies]
